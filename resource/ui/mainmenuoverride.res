@@ -1873,7 +1873,7 @@
 		"XPos"				"9999"
 		"Visible"			"1"
 		"Enabled"			"1"
-		"Image"				"../vgui/maps/menu_thumb_missing"
+		"Image"				"maps/menu_thumb_missing"
 	}
 	//===================================================================================================
 	// TEXTURE PRELOAD - HUD PANELS
