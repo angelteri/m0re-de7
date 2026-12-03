@@ -8,6 +8,36 @@
 			"ZPos"		"0"
 		}
 	}
+	"BlueTimerBG"
+	{
+		"ControlName"		"CTFImagePanel"
+		"FieldName"			"BlueTimerBG"
+		"XPos"				"2"
+		"YPos"				"0"
+		"ZPos"				"2"
+		"Wide"				"40"
+		"Tall"				"0"
+		"Visible"			"1"
+		"Enabled"			"1"
+		"proportionaltoparent"		"1"
+		"Image"				"replay/thumbnails/panels/flat_blue"
+		"Alpha"				"200"
+	}
+	"RedTimerBG"
+	{
+		"ControlName"		"CTFImagePanel"
+		"FieldName"			"RedTimerBG"
+		"XPos"				"rs1.05"
+		"YPos"				"0"
+		"ZPos"				"2"
+		"Wide"				"40"
+		"Tall"				"0"
+		"Visible"			"1"
+		"Enabled"			"1"
+		"proportionaltoparent"		"1"
+		"Image"				"replay/thumbnails/panels/flat_red"
+		"Alpha"				"200"
+	}
 	"BlueTimer"
 	{
 		"ControlName"				"CTFHudTimeStatus"

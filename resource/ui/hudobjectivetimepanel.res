@@ -1,24 +1,21 @@
 "resource/ui/hudobjectivetimepanel.res"
 {
-	"BG"	// SetupBG returns to it's original images after a reload so use this for BGs instead
+	"TimerBG"	// SetupBG returns to it's original images after a reload so use this for BGs instead
 	{
 		"ControlName"		"CTFImagePanel"
-		"FieldName"			"BG"
-		"XPos"				"cs-0.5"
+		"FieldName"			"TimerBG"
+		"XPos"				"0"
 		"YPos"				"0"
 		"ZPos"				"2"
 		"Wide"				"f0"
 		"Tall"				"0"
 		"Visible"			"1"
 		"Enabled"			"1"
+		"proportionaltoparent"		"1"
 		"Image"				"replay/thumbnails/panels/flat_blue"
 		"teambg_2"			"replay/thumbnails/panels/flat_red"
 		"teambg_3"			"replay/thumbnails/panels/flat_blue"
 		"Alpha"				"200"
-		"if_match"
-		{
-			"Wide"		"f0"
-		}
 	}
 	"ServerTimeLimitLabel"
 	{
