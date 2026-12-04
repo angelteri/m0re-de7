@@ -6,9 +6,8 @@
 //=======================================================================================================
 // For more instructions: https://github.com/Hypnootize/m0rehud/wiki/Crosshairs
 //=======================================================================================================
-
 event CrossFlash
 {
-	//	Animate "CustomCrosshair"		FgColor		"Crosshair_Flash"			Linear	0.0		0.0
-	//	Animate "CustomCrosshair"		FgColor		"Crosshair"					Linear	0.10	0.10
+    //	Animate "CustomCrosshair"		FgColor		"Crosshair_Flash"			Linear	0.0		0.0
+    //	Animate "CustomCrosshair"		FgColor		"Crosshair"					Linear	0.10	0.10
 }
