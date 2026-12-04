@@ -2,20 +2,20 @@
 {
 	"TimerBG"	// SetupBG returns to it's original images after a reload so use this for BGs instead
 	{
-		"ControlName"		"CTFImagePanel"
-		"FieldName"			"TimerBG"
-		"XPos"				"0"
-		"YPos"				"0"
-		"ZPos"				"2"
-		"Wide"				"f0"
-		"Tall"				"0"
-		"Visible"			"1"
-		"Enabled"			"1"
+		"ControlName"				"CTFImagePanel"
+		"FieldName"					"TimerBG"
+		"XPos"						"0"
+		"YPos"						"0"
+		"ZPos"						"2"
+		"Wide"						"f0"
+		"Tall"						"0"
+		"Visible"					"1"
+		"Enabled"					"1"
 		"proportionaltoparent"		"1"
-		"Image"				"replay/thumbnails/panels/flat_blue"
-		"teambg_2"			"replay/thumbnails/panels/flat_red"
-		"teambg_3"			"replay/thumbnails/panels/flat_blue"
-		"Alpha"				"200"
+		"Image"						"replay/thumbnails/panels/flat_blue"
+		"teambg_2"					"replay/thumbnails/panels/flat_red"
+		"teambg_3"					"replay/thumbnails/panels/flat_blue"
+		"Alpha"						"200"
 	}
 	"ServerTimeLimitLabel"
 	{
@@ -69,7 +69,7 @@
 		"Tall"				"0"
 		"Visible"			"0"
 		"Enabled"			"0"
-	}	
+	}
 	"TimePanelProgressBar"
 	{
 		"ControlName"		"CTFProgressBar"
