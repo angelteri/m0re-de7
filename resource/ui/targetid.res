@@ -45,7 +45,7 @@
 		"XPos"						"0"
 		"YPos"						"cs-0.5"
 		"ZPos"						"-1"
-		"Wide"						"252"
+		"Wide"						"9999"	// f0 won't do its thing soz :(
 		"Tall"						"12"
 		"Visible"					"1"
 		"Enabled"					"1"
