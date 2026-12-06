@@ -3,6 +3,6 @@
 {
 	"TitleBG"
 	{
-		"Image"		"replay/thumbnails/panels/flat_blue"
+		"Image"		"../hud/color_panel_blu"
 	}
 }

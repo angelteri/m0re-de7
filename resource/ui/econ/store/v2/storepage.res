@@ -365,121 +365,121 @@
 			"all"
 			{
 				"userdata"				"0"
-				"image_default"			"replay/thumbnails/portraits/tflogo_gray"
-				"image_armed"			"replay/thumbnails/portraits/tflogo"
-				"image_selected"		"replay/thumbnails/portraits/tflogo"
+				"image_default"			"class_icons/filter_all"
+				"image_armed"			"class_icons/filter_all"
+				"image_selected"		"class_icons/filter_all_on"
 				"tooltiptext"			"#TF_Items_All"
 				"SubImage"
 				{
-					"Image"		"class_icons/filter_all"
+					"image"		"class_icons/filter_all"
 				}
 			}
 			"scout"
 			{
 				"userdata"				"1"
-				"image_default"			"replay/thumbnails/portraits/scout_gray"
-				"image_armed"			"replay/thumbnails/portraits/scout"
-				"image_selected"		"replay/thumbnails/portraits/scout"
+				"image_default"			"class_icons/filter_scout"
+				"image_armed"			"class_icons/filter_scout"
+				"image_selected"		"class_icons/filter_scout_on"
 				"tooltiptext"			"#TF_Items_Scout"
 				"SubImage"
 				{
-					"Image"		"class_icons/filter_scout"
+					"image"		"class_icons/filter_scout"
 				}
 			}
 			"soldier"
 			{
 				"userdata"				"3"
-				"image_default"			"replay/thumbnails/portraits/soldier_gray"
-				"image_armed"			"replay/thumbnails/portraits/soldier"
-				"image_selected"		"replay/thumbnails/portraits/soldier"
+				"image_default"			"class_icons/filter_soldier"
+				"image_armed"			"class_icons/filter_soldier"
+				"image_selected"		"class_icons/filter_soldier_on"
 				"tooltiptext"			"#TF_Items_Soldier"
 				"SubImage"
 				{
-					"Image"		"class_icons/filter_soldier"
+					"image"		"class_icons/filter_soldier"
 				}
 			}
 			"pyro"
 			{
 				"userdata"				"7"
-				"image_default"			"replay/thumbnails/portraits/pyro_gray"
-				"image_armed"			"replay/thumbnails/portraits/pyro"
-				"image_selected"		"replay/thumbnails/portraits/pyro"
+				"image_default"			"class_icons/filter_pyro"
+				"image_armed"			"class_icons/filter_pyro"
+				"image_selected"		"class_icons/filter_pyro_on"
 				"tooltiptext"			"#TF_Items_Pyro"
 				"SubImage"
 				{
-					"Image"		"class_icons/filter_pyro"
+					"image"		"class_icons/filter_pyro"
 				}
 			}
 			"demo"
 			{
 				"userdata"				"4"
-				"image_default"			"replay/thumbnails/portraits/demoman_gray"
-				"image_armed"			"replay/thumbnails/portraits/demoman"
-				"image_selected"		"replay/thumbnails/portraits/demoman"
+				"image_default"			"class_icons/filter_demo"
+				"image_armed"			"class_icons/filter_demo"
+				"image_selected"		"class_icons/filter_demo_on"
 				"tooltiptext"			"#TF_Items_Demoman"
 				"SubImage"
 				{
-					"Image"		"class_icons/filter_demo"
+					"image"		"class_icons/filter_demo"
 				}
 			}
 			"heavy"
 			{
 				"userdata"				"6"
-				"image_default"			"replay/thumbnails/portraits/heavy_gray"
-				"image_armed"			"replay/thumbnails/portraits/heavy"
-				"image_selected"		"replay/thumbnails/portraits/heavy"
+				"image_default"			"class_icons/filter_heavy"
+				"image_armed"			"class_icons/filter_heavy"
+				"image_selected"		"class_icons/filter_heavy_on"
 				"tooltiptext"			"#TF_Items_Heavy"
 				"SubImage"
 				{
-					"Image"		"class_icons/filter_heavy"
+					"image"		"class_icons/filter_heavy"
 				}
 			}
 			"engineer"
 			{
 				"userdata"				"9"
-				"image_default"			"replay/thumbnails/portraits/engineer_gray"
-				"image_armed"			"replay/thumbnails/portraits/engineer"
-				"image_selected"		"replay/thumbnails/portraits/engineer"
+				"image_default"			"class_icons/filter_engineer"
+				"image_armed"			"class_icons/filter_engineer"
+				"image_selected"		"class_icons/filter_engineer_on"
 				"tooltiptext"			"#TF_Items_Engineer"
 				"SubImage"
 				{
-					"Image"		"class_icons/filter_engineer"
+					"image"		"class_icons/filter_engineer"
 				}
 			}
 			"medic"
 			{
 				"userdata"				"5"
-				"image_default"			"replay/thumbnails/portraits/medic_gray"
-				"image_armed"			"replay/thumbnails/portraits/medic"
-				"image_selected"		"replay/thumbnails/portraits/medic"
+				"image_default"			"class_icons/filter_medic"
+				"image_armed"			"class_icons/filter_medic"
+				"image_selected"		"class_icons/filter_medic_on"
 				"tooltiptext"			"#TF_Items_Medic"
 				"SubImage"
 				{
-					"Image"		"class_icons/filter_medic"
+					"image"		"class_icons/filter_medic"
 				}
 			}
 			"sniper"
 			{
 				"userdata"				"2"
-				"image_default"			"replay/thumbnails/portraits/sniper_gray"
-				"image_armed"			"replay/thumbnails/portraits/sniper"
-				"image_selected"		"replay/thumbnails/portraits/sniper"
+				"image_default"			"class_icons/filter_sniper"
+				"image_armed"			"class_icons/filter_sniper"
+				"image_selected"		"class_icons/filter_sniper_on"
 				"tooltiptext"			"#TF_Items_Sniper"
 				"SubImage"
 				{
-					"Image"		"class_icons/filter_sniper"
+					"image"		"class_icons/filter_sniper"
 				}
 			}
 			"spy"
 			{
 				"userdata"				"8"
-				"image_default"			"replay/thumbnails/portraits/spy_gray"
-				"image_armed"			"replay/thumbnails/portraits/spy"
-				"image_selected"		"replay/thumbnails/portraits/spy"
+				"image_default"			"class_icons/filter_spy"
+				"image_armed"			"class_icons/filter_spy"
+				"image_selected"		"class_icons/filter_spy_on"
 				"tooltiptext"			"#TF_Items_Spy"
 				"SubImage"
 				{
-					"Image"		"class_icons/filter_spy"
+					"image"		"class_icons/filter_spy"
 				}
 			}
 		}

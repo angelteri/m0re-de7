@@ -12,10 +12,14 @@
 		"Visible"					"1"
 		"Enabled"					"1"
 		"ProportionalToParent"		"1"
-		"Image"						"replay/thumbnails/panels/flat_blue"
+		"Image"						"../hud/color_panel_blu"
 		"ScaleImage"				"1"
-		"teambg_2"					"replay/thumbnails/panels/flat_blue"
-		"teambg_3"					"replay/thumbnails/panels/flat_blue"
+		"teambg_2"					"../hud/color_panel_blu"
+		"teambg_3"					"../hud/color_panel_blu"
+		"src_corner_height"			"15"
+		"src_corner_width"			"15"
+		"draw_corner_width"			"0"
+		"draw_corner_height"		"0"
 	}
 	"GoalLabel"
 	{

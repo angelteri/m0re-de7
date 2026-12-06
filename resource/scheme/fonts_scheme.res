@@ -2234,7 +2234,7 @@
 		{
 			"1"
 			{
-				"name"			"coolvetica_rg_bold"
+				"name"			"TF2 Secondary"
 				"Tall"			"9"
 				"weight"		"500"
 				"additive"		"0"
@@ -2916,35 +2916,48 @@
 		"2"		"resource/tfd.ttf"
 		"3"
 		{
+			"font"		"resource/tf2secondary.ttf"
+			"name"		"TF2 Secondary"
+			"russian"
+			{
+				"range"		"0x0000 0xFFFF"
+			}
+			"polish"
+			{
+				"range"		"0x0000 0xFFFF"
+			}
+		}
+		"4"
+		{
 			"Font"		"resource/scheme/fonts/surface_medium.otf"
 			"name"		"surface_medium"
 		}
-		"4"
+		"5"
 		{
 			"Font"		"resource/scheme/fonts/surface_medium_numbers.otf"
 			"name"		"surface_medium_numbers"
 		}
-		"5"
+		"6"
 		{
 			"Font"		"resource/scheme/fonts/coolvetica.ttf"
 			"name"		"coolvetica_rg_bold"
 		}
-		"6"
+		"7"
 		{
 			"Font"		"resource/scheme/fonts/blocks.ttf"
 			"name"		"blocks"
 		}
-		"7"
+		"8"
 		{
 			"Font"		"resource/scheme/fonts/m0rehud_icons.ttf"
 			"name"		"m0rehud_icons_v13"
 		}
-		"8"
+		"9"
 		{
 			"Font"		"resource/scheme/fonts/square_edit.ttf"
 			"name"		"square_edit"
 		}
-		"9"
+		"10"
 		{
 			"Font"		"resource/scheme/fonts/surface_uber_icons.ttf"
 			"name"		"surface_uber_icons"
