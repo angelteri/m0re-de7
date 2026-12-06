@@ -16,22 +16,6 @@
 		"paintBackgroundtype"		"0"
 		"BGcolor_Override"			"TransparentLightBlack"
 	}
-	"CompassBackground"
-	{
-		"ControlName"				"ImagePanel"
-		"FieldName"					"CompassBackground"
-		"XPos"						"c-45"
-		"YPos"						"rs1-14"
-		"ZPos"						"-1"
-		"Wide"						"26"
-		"Tall"						"12"
-		"Visible"					"1"
-		"Enabled"					"1"
-		"ProportionalToParent"		"1"
-		"Image"						"replay/thumbnails/mvm/compass_fix"
-		"ScaleImage"				"1"
-		"drawcolor"					"28 26 25 255"
-	}
 	"FillContainer"
 	{
 		"ControlName"				"EditablePanel"
