@@ -172,7 +172,7 @@
 	{
 		"FieldName"					"CHealthAccountPanel"
 		"XPos"						"0"
-		"YPos"						"r25"
+		"YPos"						"rs1"
 		"Wide"						"f0"
 		"Tall"						"25"
 		"Visible"					"1"
