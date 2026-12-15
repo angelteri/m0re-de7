@@ -106,23 +106,6 @@
 		"Alpha"					"0"
 		"Pin_To_Sibling"		"HealthValue_Shadow"
 	}
-	"HealthValue_Shadow_Black"	// RANDOM NAME SO IT DOESN'T APPLY ANY ANIMATION
-	{
-		"ControlName"			"CExLabel"
-		"FieldName"				"HealthValue_Shadow_Black"
-		"XPos"					"-2"
-		"YPos"					"-2"
-		"ZPos"					"5"
-		"Wide"					"150"
-		"Tall"					"80"
-		"Visible"				"0"
-		"Enabled"				"1"
-		"LabelText"				"%Health%"
-		"TextAlignment"			"center"
-		"Font"					"m0refont58"
-		"FGColor"				"Black"
-		"Pin_To_Sibling"		"HealthValue"
-	}
 	//==================================================================================================================================================
 	// STATUS ICONS ANCHOR
 	// Moves all the status icons at the same time
