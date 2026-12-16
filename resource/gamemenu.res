@@ -5,8 +5,8 @@
 	//====================================================================================================================================================
 	"Version"
 	{
-		"label"				"m0rehud 7.3"
-		"Command"			"engine showconsole; echo m0rehud by Hypnotize, created by m0re. Download new versions @ github.com/Hypnootize/m0rehud"
+		"label"				"m0re-de7 v2 (7.3)"
+		"Command"			"engine showconsole; echo (v2); echo debloated build of m0rehud 7.x vanilla @ github.com/angelteri/m0re-de7"
 		"OnlyAtMenu"		"1"
 	}
 	"Servers"
