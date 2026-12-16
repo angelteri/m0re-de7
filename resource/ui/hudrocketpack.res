@@ -2,6 +2,7 @@
 "#base"		"huditemeffectmeter_#bottom.res"
 // BASE CONTENT, USE THIS TO MAKE YOUR EDITS!!
 "#base"		"huditemeffectmeter_base.res"
+// THERMAL THRUSTER VALUES
 "resource/ui/hudrocketpack.res"
 {
 	"HudItemEffectMeter"

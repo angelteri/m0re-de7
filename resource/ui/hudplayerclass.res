@@ -1,5 +1,6 @@
-// CUSTOMIZATIONS
+// HUD CROSSHAIR
 "#base"		"../../scripts/crosshairs/crosshairs.res"
+// BASE CONTENT
 "resource/ui/hudplayerclass.res"
 {
 	"HudPlayerClass"
