@@ -1,5 +1,4 @@
-// BASE CONTENT
-//#base "hudinspectpanel.res"
+"#base"		"hudinspectpanel.res"
 "resource/ui/freezepanel_basic.res"
 {
 	"FreezePanel"
@@ -134,52 +133,10 @@
 	}
 	"ItemPanel"
 	{
-		"ControlName"				"CItemModelPanel"
-		"FieldName"					"ItemPanel"
-		"XPos"						"r200"
-		"YPos"						"0"
-		"ZPos"						"10"
-		"Wide"						"190"
-		"Tall"						"100"
-		"Visible"					"0"
-		"PaintBorder"				"0"
-		"PaintBackground"			"1"
-		"PaintBackgroundType"		"0"
-		"BGColor_Override"			"TransparentLightBlack"
-		"Model_Ypos"				"20"
-		"Model_Center_X"			"1"
-		"Model_Wide"				"80"
-		"Model_Tall"				"50"
-		"text_xpos"					"10"
-		"Text_ypos"					"10"
-		"text_wide"					"170"
-		"Text_Center"				"1"
-		"max_text_height"			"100"
-		"Padding_Height"			"10"
-		"Resize_To_Text"			"1"
-		"Text_ForceSize"			"2"
-		"alpha"						"255"
-		"itemmodelpanel"
-		{
-			"FieldName"					"itemmodelpanel"
-			"use_item_rendertarget"		"0"
-			"useparentbg"				"1"
-		}
+		"XPos"		"r200"
 		"ItemLabel"
 		{
-			"ControlName"		"CExLabel"
-			"FieldName"			"ItemLabel"
-			"XPos"				"10"
-			"YPos"				"3"
-			"ZPos"				"1"
-			"Wide"				"270"
-			"Tall"				"9"
-			"Visible"			"1"
-			"Enabled"			"1"
-			"Font"				"m0refont11"
-			"LabelText"			"#FreezePanel_Item"
-			"TextAlignment"		"west"
-			"alpha"				"255"
+			"alpha"		"255"
 		}
 	}
 	//==================================================================================================================================================
