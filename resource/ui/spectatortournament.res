@@ -1,5 +1,4 @@
-// BASE CONTENT
-"#base"		"hudinspectpanel.res"
+"#base"		"spectator.res"
 "resource/ui/spectatortournament.res"
 {
 	"SpecGUI"
@@ -190,18 +189,6 @@
 	}
 	"ReinforcementsLabel"
 	{
-		"ControlName"		"CExLabel"
-		"FieldName"			"ReinforcementsLabel"
-		"XPos"				"c-100"
-		"YPos"				"50"
-		"Wide"				"200"
-		"Tall"				"15"
-		"Visible"			"1"
-		"Enabled"			"1"
-		"LabelText"			"#game_respawntime_in_secs"
-		"TextAlignment"		"center"
-		"Font"				"m0refont12Shadow"
-		"FGColor"			"White"
 		"if_mvm"
 		{
 			"YPos"		"110"
@@ -209,16 +196,11 @@
 	}
 	"BuyBackLabel"
 	{
-		"ControlName"				"CExLabel"
-		"FieldName"					"BuyBackLabel"
 		"XPos"						"cs-0.5"
 		"YPos"						"2"
 		"Wide"						"380"
 		"Tall"						"14"
-		"Visible"					"0"
-		"Enabled"					"1"
 		"LabelText"					"#TF_PVE_Buyback"
-		"TextAlignment"				"center"
 		"Font"						"m0refont14Shadow"
 		"Wrap"						"1"
 		"CenterWrap"				"1"
@@ -227,17 +209,6 @@
 		{
 			"Visible"		"1"
 		}
-	}
-	"Spectator_Extras"
-	{
-		"ControlName"		"EditablePanel"
-		"FieldName"			"Spectator_Extras"
-		"XPos"				"0"
-		"YPos"				"0"
-		"Wide"				"f0"
-		"Tall"				"480"
-		"Visible"			"1"
-		"Enabled"			"1"
 	}
 	//==================================================================================================================================================
 	// REMOVED ELEMENTS
