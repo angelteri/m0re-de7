@@ -1040,16 +1040,31 @@
 	"TrainingComplete"
 	{
 	}
+	"InspectAnchor"
+	{
+		"ControlName"		"Panel"
+		"FieldName"			"InspectAnchor"
+		"XPos"				"rs1.5-10"
+		"YPos"				"rs1"
+		"ZPos"				"7"
+		"Wide"				"1"
+		"Tall"				"1"
+		"Visible"			"0"
+		"Enabled"			"1"
+	}
 	"HudInspectPanel"
 	{
-		"FieldName"		"HudInspectPanel"
-		"Visible"		"0"
-		"Enabled"		"1"
-		"XPos"			"r200"
-		"YPos"			"rs1"
-		"ZPos"			"10"
-		"Wide"			"190"
-		"Tall"			"f0"
+		"FieldName"					"HudInspectPanel"
+		"Visible"					"0"
+		"Enabled"					"1"
+		"XPos"						"0"
+		"YPos"						"0"
+		"ZPos"						"10"
+		"Wide"						"190"
+		"Tall"						"f0"
+		"Pin_To_Sibling"			"InspectAnchor"
+		"Pin_Corner_To_Sibling"		"PIN_BOTTOMRIGHT"
+		"Pin_To_Sibling_Corner"		"PIN_BOTTOMRIGHT"
 	}
 	"HudTFCrosshair"
 	{
