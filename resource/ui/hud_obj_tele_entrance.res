@@ -194,7 +194,7 @@
 			"Visible"					"1"
 			"Enabled"					"1"
 			"ProportionalToParent"		"1"
-			"icon"						"obj_eng_status_area_sentry_alrt"
+			"icon"						"obj_eng_status_area_sentry_alrt_m0re"
 		}
 		"WrenchIcon"
 		{
