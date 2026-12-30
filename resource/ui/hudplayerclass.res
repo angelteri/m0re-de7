@@ -75,7 +75,7 @@
 		}
 		"CustomClassData"
 		{
-			"Undefined"
+			"Undefined"					// Keep or Suffer
 			{
 			}
 			"Scout"
@@ -93,7 +93,7 @@
 				"fov"			"40"	// Model Size / Camera Zoom
 				"angles_x"		"-5"	// Forward-Back Rotation
 				"angles_y"		"205"	// Angle at which the model aims
-				"angles_z"		"0"	// Left-Right Rotation
+				"angles_z"		"0"		// Left-Right Rotation
 				"origin_x"		"130"	// Model distance from the camera
 				"origin_y"		"12"	// Move Left-Right
 				"origin_z"		"-82"	// Move Up-Down
@@ -123,7 +123,7 @@
 				"fov"			"40"	// Model Size / Camera Zoom
 				"angles_x"		"-3"	// Forward-Back Rotation
 				"angles_y"		"200"	// Angle at which the model aims
-				"angles_z"		"0"	// Left-Right Rotation
+				"angles_z"		"0"		// Left-Right Rotation
 				"origin_x"		"130"	// Model distance from the camera
 				"origin_y"		"10"	// Move Left-Right
 				"origin_z"		"-84"	// Move Up-Down
@@ -133,7 +133,7 @@
 				"fov"			"50"	// Model Size / Camera Zoom
 				"angles_x"		"-3"	// Forward-Back Rotation
 				"angles_y"		"180"	// Angle at which the model aims
-				"angles_z"		"0"	// Left-Right Rotation
+				"angles_z"		"0"		// Left-Right Rotation
 				"origin_x"		"130"	// Model distance from the camera
 				"origin_y"		"10"	// Move Left-Right
 				"origin_z"		"-86"	// Move Up-Down
